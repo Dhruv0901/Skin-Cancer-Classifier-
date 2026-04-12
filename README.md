@@ -1,6 +1,12 @@
 # Skin Cancer Classifier Pipeline
 
-This repository now exposes the notebook workflow as a production-style Python pipeline.
+This repository is a production-style deep learning project for classifying dermoscopic images as benign or malignant using ResNet18. The pipeline covers data loading, preprocessing, augmentation, model training, evaluation, and saved-checkpoint inference. It also includes Grad-CAM explainability so predictions can be visualized and interpreted more clearly. The project is organized into modular components with a CLI for training, evaluation, prediction, and explanation generation.
+
+
+
+# Performance 
+
+<img width="807" height="3990" alt="output" src="https://github.com/user-attachments/assets/e54196d6-7c5e-4b56-ab5b-c67e4957ba0a" />
 
 ## Commands
 
